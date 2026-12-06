@@ -1,0 +1,60 @@
+/* ================================
+   SIDEBAR NAVIGATION
+================================ */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background: #1f2937;
+    color: white;
+    position: fixed;
+    left: 0;
+    top: 0;
+    padding: 20px 0;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    text-align: center;
+    font-size: 20px;
+    margin: 0 15px 25px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #374151;
+}
+
+.sidebar-menu {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.sidebar-menu li {
+    margin: 3px 10px;
+}
+
+.sidebar-menu a {
+    display: block;
+    color: #ffffff;
+    text-decoration: none;
+    padding: 12px 15px;
+    border-radius: 6px;
+    transition: 0.2s;
+}
+
+.sidebar-menu a:hover {
+    background: #374151;
+}
+
+.menu-title {
+    color: #9ca3af;
+    font-size: 13px;
+    font-weight: bold;
+    padding: 15px 15px 5px;
+    text-transform: uppercase;
+}
+
+.logout-menu {
+    margin-top: 20px !important;
+    border-top: 1px solid #374151;
+    padding-top: 10px;
+}
